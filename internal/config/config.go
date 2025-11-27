@@ -3,7 +3,7 @@ package config
 import (
 	"encoding/json"
 	"os"
-	"path/filepath"
+	//"path/filepath"
 )
 
 const configFileName = ".gatorconfig.json"
@@ -41,12 +41,8 @@ func Read() (Config, error) {
 }
 
 func getConfigFilePath() (string, error) {
-	home, err := os.UserHomeDir()
-	if err != nil {
-		return "", err
-	}
-	fullPath := filepath.Join(home, configFileName)
-	return fullPath, nil
+    fullPath := `/mnt/c/Users/hunin/` + configFileName
+    return fullPath, nil
 }
 
 func write(cfg Config) error {

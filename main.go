@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"log"
 
-	"github.com/bootdotdev/gator/internal/config"
+	"github.com/nkoele413/gator/internal/config"
 )
 
 func main() {

@@ -3,7 +3,7 @@ package config
 import (
 	"encoding/json"
 	"os"
-	//"path/filepath"
+
 )
 
 const configFileName = ".gatorconfig.json"
